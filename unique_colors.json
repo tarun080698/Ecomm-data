@@ -1,0 +1,85 @@
+{
+  "colors": [
+    {
+      "Demo Image": "blank.svg"
+    },
+    {
+      "stripe": "stripe.svg"
+    },
+    {
+      "navy": "#000080"
+    },
+    {
+      "skyblue": "#87ceeb"
+    },
+
+    {
+      "lavender": "#e6e6fa"
+    },
+
+    {
+      "pink": "#ffc0cb"
+    },
+    
+    {
+      "black": "#000000"
+    },
+    {
+      "plum": "#dda0dd"
+    },
+    {
+      "purple": "#800080"
+    },
+    {
+      "orange": "#ffa500"
+    },
+    {
+      "white": "#ffffff"
+    },
+    {
+      "gold": "#ffd700"
+    },
+    {
+      "brown": "#a52a2a"
+    },
+    {
+      "green": "#008000"
+    },
+    {
+      "turquoise": "#40e0d0"
+    },
+    {
+      "coral": "#ff7f50"
+    },
+    {
+      "FUCHSIA": "#ff00ff"
+    },
+    {
+      "IVORY": "#fffff0"
+    },
+    {
+      "SILVER": "#c0c0c0"
+    },
+    {
+      "TEAL": "#008080"
+    },
+    {
+      "BLUE": "#0000ff"
+    },
+    {
+      "AQUA": "#00ffff"
+    },
+    {
+      "YELLOW": "#ffff00"
+    },
+    {
+      "LIGHTBLUE": "#add8e6"
+    },
+    {
+      "GREY": "#808080"
+    },
+    {
+      "olive": "#808000"
+    }
+  ]
+}

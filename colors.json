@@ -1,0 +1,157 @@
+{
+  "colors": [
+    {
+      "Demo Image": "blank.svg"
+    },
+    {
+      "stripe": "stripe.svg"
+    },
+    {
+      "navy": "#000080"
+    },
+    {
+      "skyblue": "#87ceeb"
+    },
+    {
+      "blush": "not found"
+    },
+    {
+      "lavender": "#e6e6fa"
+    },
+    {
+      "mint": "not found"
+    },
+    {
+      "pink": "#ffc0cb"
+    },
+    {
+      "sangria": "not found"
+    },
+    {
+      "gray": "not found"
+    },
+    {
+      "red": "not found"
+    },
+    {
+      "black": "#000000"
+    },
+    {
+      "plum": "#dda0dd"
+    },
+    {
+      "purple": "#800080"
+    },
+    {
+      "orange": "#ffa500"
+    },
+    {
+      "white": "#ffffff"
+    },
+    {
+      "gold": "#ffd700"
+    },
+    {
+      "brown": "#a52a2a"
+    },
+    {
+      "green": "#008000"
+    },
+    {
+      "turquoise": "#40e0d0"
+    },
+    {
+      "coral": "#ff7f50"
+    },
+
+    {
+      "BLACK": "#000000"
+    },
+
+    {
+      "CORAL": "#ff7f50"
+    },
+
+    {
+      "FUCHSIA": "#ff00ff"
+    },
+    {
+      "GREEN": "#008000"
+    },
+    {
+      "IVORY": "#fffff0"
+    },
+    {
+      "LAVENDER": "#e6e6fa"
+    },
+
+    {
+      "NAVY": "#000080"
+    },
+
+    {
+      "PINK": "#ffc0cb"
+    },
+    {
+      "PURPLE": "#800080"
+    },
+    {
+      "RED": "#ff0000"
+    },
+
+    {
+      "SILVER": "#c0c0c0"
+    },
+    {
+      "TEAL": "#008080"
+    },
+    {
+      "TURQUOISE": "#40e0d0"
+    },
+    {
+      "WHITE": "#ffffff"
+    },
+    {
+      "GOLD": "#ffd700"
+    },
+    {
+      "BLUE": "#0000ff"
+    },
+    {
+      "AQUA": "#00ffff"
+    },
+    {
+      "YELLOW": "#ffff00"
+    },
+    {
+      "BROWN": "#a52a2a"
+    },
+    {
+      "LIGHTBLUE": "#add8e6"
+    },
+    {
+      "GREY": "#808080"
+    },
+    {
+      "teal": "#008080"
+    },
+    {
+      "ivory": "#fffff0"
+    },
+    {
+      "PLUM": "#dda0dd"
+    },
+    {
+      "ORANGE": "#ffa500"
+    },
+    {
+      "olive": "#808000"
+    },
+    {
+      "purple": "#800080"
+    },
+    {
+      "black": "#000000"
+    }
+  ]
+}
